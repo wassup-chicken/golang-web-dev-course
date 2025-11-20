@@ -45,6 +45,9 @@ func request(conn net.Conn) {
 			// request line
 			m := strings.Fields(ln)[0]
 			fmt.Println("***METHOD", m)
+			// url
+			u := strings.Fields(ln)[1]
+			fmt.Println("***URI", u)
 		}
 		if ln == "" {
 			// headers are done
